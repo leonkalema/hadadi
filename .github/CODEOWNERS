@@ -1,0 +1,9 @@
+# Default owner for everything
+* @leonkalema
+
+# Workflows require approval
+/.github/ @leonkalema
+
+# Security-sensitive files
+/.env* @leonkalema
+/docs/ADR-* @leonkalema
